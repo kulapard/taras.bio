@@ -34,7 +34,7 @@ export const socials: SocialLink[] = [
 
 export const links: LinkItem[] = [
   { label: 'My Code', href: 'https://github.com/kulapard', icon: 'github' },
-  { label: 'My Articles on HackerNoon', href: 'https://hackernoon.com/u/taras', icon: 'hackernoon' },
+  { label: 'My Articles on HackerNoon', href: 'https://hackernoon.com/u/taras_n4git', icon: 'hackernoon' },
   { label: 'Buy Me a Coffee', href: 'https://www.buymeacoffee.com/kulapard', icon: 'buymeacoffee' },
 ];
 

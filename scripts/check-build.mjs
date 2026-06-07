@@ -17,7 +17,7 @@ const required = [
   'https://www.linkedin.com/in/kulapard/',
   // links
   'https://github.com/kulapard',
-  'https://hackernoon.com/u/taras',
+  'https://hackernoon.com/u/taras_n4git',
   'https://www.buymeacoffee.com/kulapard',
   // projects
   'https://github.com/kulapard/aiohttp-apigami',
