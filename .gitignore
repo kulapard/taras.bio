@@ -1,0 +1,10 @@
+# dependencies
+node_modules/
+# build output
+dist/
+.astro/
+# archived pre-existing files (not part of fresh build)
+_archive_old/
+# os / editor
+.DS_Store
+*.log
