@@ -11,6 +11,6 @@
   },
   "dependencies": {
     "astro": "^4.16.0",
-    "simple-icons": "^13.0.0"
+    "simple-icons": "^16.23.0"
   }
 }
