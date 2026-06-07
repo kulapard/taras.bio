@@ -1,0 +1,38 @@
+// Asserts every captured URL and key content string is present in the built HTML.
+// Run after `npm run build`. Exits non-zero on any missing item.
+import { readFileSync } from 'node:fs';
+
+const html = readFileSync(new URL('../dist/index.html', import.meta.url), 'utf8');
+
+const required = [
+  // profile
+  'Taras Drapalyuk',
+  'Passionate software developer with 10+ years of experience @ ANNA Money',
+  '/profile.png',
+  // socials
+  'https://instagram.com/kulapard',
+  'https://t.me/kulapard',
+  'https://twitter.com/kulapard',
+  'https://www.facebook.com/kulapard',
+  'https://www.linkedin.com/in/kulapard/',
+  // links
+  'https://github.com/kulapard',
+  'https://hackernoon.com/u/taras',
+  'https://www.buymeacoffee.com/kulapard',
+  // projects
+  'https://github.com/kulapard/aiohttp-apigami',
+  'https://github.com/kulapard/gol',
+  'https://github.com/kulapard/dayone-to-obsidian',
+  // seo / og
+  'og:image',
+  'twitter:card',
+];
+
+const missing = required.filter((s) => !html.includes(s));
+
+if (missing.length > 0) {
+  console.error('check-build FAILED. Missing from dist/index.html:');
+  for (const m of missing) console.error('  - ' + m);
+  process.exit(1);
+}
+console.log(`check-build OK — all ${required.length} required strings present.`);
