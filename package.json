@@ -1,0 +1,16 @@
+{
+  "name": "taras-bio",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "node scripts/check-build.mjs"
+  },
+  "dependencies": {
+    "astro": "^4.16.0",
+    "simple-icons": "^13.0.0"
+  }
+}
