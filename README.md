@@ -21,19 +21,24 @@ npm run check    # assert all links/meta present in dist/index.html
 
 ## Deploy (Cloudflare Pages, free tier)
 
-The free tier comfortably covers this site: unlimited bandwidth and requests, free SSL, free custom domains, 500 builds/month.
+Free tier covers this site: unlimited bandwidth/requests, free SSL, free custom domains, 500 builds/month.
 
-First deploy via Wrangler:
+**Auto-deploy (current setup).** The `taras-bio` Pages project is connected to this GitHub repo. Every push to `main` builds (`npm run build`) and publishes `dist/` to `https://taras-bio.pages.dev`; pull requests get preview deployments. Nothing to run — just `git push`.
+
+Build settings (Cloudflare dashboard → Workers & Pages → `taras-bio` → Settings → Builds & deployments):
+
+- Production branch: `main`
+- Framework preset: Astro
+- Build command: `npm run build`
+- Build output directory: `dist`
+
+**Manual deploy (fallback).**
 
 ```bash
 npx wrangler login                 # opens browser; authorize Cloudflare
 npm run build
 npx wrangler pages deploy dist --project-name=taras-bio
 ```
-
-This publishes to `https://taras-bio.pages.dev`.
-
-For auto-deploy on push: in the Cloudflare dashboard → Workers & Pages → connect the `kulapard/taras.bio` GitHub repo. Build command `npm run build`, output directory `dist`.
 
 ## Custom domain (taras.bio) — follow-up
 
