@@ -1,7 +1,50 @@
 ---
+import '../styles/global.css';
+import { profile, seo, links, projects } from '../data/site';
+import ProfileHeader from '../components/ProfileHeader.astro';
+import SocialBar from '../components/SocialBar.astro';
+import LinkButton from '../components/LinkButton.astro';
+import ShareButton from '../components/ShareButton.astro';
+
+const site = Astro.site ?? new URL('https://taras.bio');
+const canonical = new URL('/', site).href;
+const ogImage = new URL(seo.image, site).href;
 ---
 <!doctype html>
 <html lang="en">
-  <head><meta charset="utf-8" /><title>taras.bio</title></head>
-  <body><p>scaffold ok</p></body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{seo.title}</title>
+    <meta name="description" content={seo.description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content={seo.title} />
+    <meta property="og:description" content={seo.description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={seo.title} />
+    <meta name="twitter:description" content={seo.description} />
+    <meta name="twitter:image" content={ogImage} />
+  </head>
+  <body>
+    <ShareButton />
+    <main class="container">
+      <ProfileHeader />
+      <SocialBar />
+
+      <section class="links">
+        {links.map((l) => <LinkButton href={l.href} label={l.label} icon={l.icon} />)}
+      </section>
+
+      <h2 class="section-title">My projects:</h2>
+      <section class="links">
+        {projects.map((p) => <LinkButton href={p.href} label={p.label} />)}
+      </section>
+    </main>
+  </body>
 </html>
