@@ -10,7 +10,7 @@
     "check": "node scripts/check-build.mjs"
   },
   "dependencies": {
-    "astro": "^4.16.0",
+    "astro": "^6.4.4",
     "simple-icons": "^13.0.0"
   }
 }
