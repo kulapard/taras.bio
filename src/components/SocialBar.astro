@@ -1,0 +1,19 @@
+---
+import Icon from './Icon.astro';
+import { socials } from '../data/site';
+---
+<nav class="social-bar" aria-label="Social links">
+  {
+    socials.map((s) => (
+      <a
+        class="social-bar__link"
+        href={s.href}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={s.platform}
+      >
+        <Icon name={s.icon} size={22} />
+      </a>
+    ))
+  }
+</nav>

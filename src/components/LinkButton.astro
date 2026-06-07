@@ -1,0 +1,17 @@
+---
+import Icon from './Icon.astro';
+
+interface Props {
+  href: string;
+  label: string;
+  icon?: string;
+}
+
+const { href, label, icon } = Astro.props;
+---
+<a class="link-button" href={href} target="_blank" rel="noopener noreferrer">
+  {icon && (
+    <span class="link-button__icon"><Icon name={icon} size={24} /></span>
+  )}
+  <span class="link-button__label">{label}</span>
+</a>
