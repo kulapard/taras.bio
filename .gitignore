@@ -8,3 +8,6 @@ _archive_old/
 # os / editor
 .DS_Store
 *.log
+
+# local Claude Code tooling
+.claude/
