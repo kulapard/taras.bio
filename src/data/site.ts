@@ -12,7 +12,7 @@ export interface LinkItem {
 
 export const profile = {
   name: 'Taras Drapalyuk',
-  bio: 'Passionate software developer with 10+ years of experience @ ANNA Money',
+  bio: 'Senior software developer @ ANNA Money — 10+ years building Python and Go open source (aiohttp, MCP)',
   verified: true,
   photo: '/profile.png',
 } as const;
@@ -20,7 +20,7 @@ export const profile = {
 export const seo = {
   title: 'Taras Drapalyuk',
   description:
-    'Passionate software developer with 10+ years of experience @ ANNA Money',
+    'Senior software developer @ ANNA Money — 10+ years building Python and Go open source (aiohttp, MCP)',
   image: '/profile.png',
 } as const;
 
@@ -39,7 +39,8 @@ export const links: LinkItem[] = [
 ];
 
 export const projects: LinkItem[] = [
-  { label: 'API documentation and validation for aiohttp', href: 'https://github.com/kulapard/aiohttp-apigami' },
-  { label: "Conway's Game of Life in Go", href: 'https://github.com/kulapard/gol' },
-  { label: 'DayOne -> Obsidian Converter', href: 'https://github.com/kulapard/dayone-to-obsidian' },
+  { label: 'MCP servers on aiohttp', href: 'https://github.com/kulapard/aiohttp-mcp' },
+  { label: 'OpenAPI/Swagger docs & validation for aiohttp', href: 'https://github.com/kulapard/aiohttp-apigami' },
+  { label: 'Day One to Obsidian converter', href: 'https://github.com/kulapard/dayone-to-obsidian' },
+  { label: 'Run git/hg across many repos at once (Go CLI)', href: 'https://github.com/kulapard/go-eatme' },
 ];
