@@ -7,7 +7,7 @@ const html = readFileSync(new URL('../dist/index.html', import.meta.url), 'utf8'
 const required = [
   // profile
   'Taras Drapalyuk',
-  'Senior software developer @ ANNA Money — 10+ years building Python and Go open source (aiohttp, MCP)',
+  'Senior software developer @ ANNA Money — 10+ years building Python and Go open source',
   '/profile.png',
   // socials
   'https://instagram.com/kulapard',

@@ -12,7 +12,7 @@ export interface LinkItem {
 
 export const profile = {
   name: 'Taras Drapalyuk',
-  bio: 'Senior software developer @ ANNA Money — 10+ years building Python and Go open source (aiohttp, MCP)',
+  bio: 'Senior software developer @ ANNA Money — 10+ years building Python and Go open source',
   verified: true,
   photo: '/profile.png',
 } as const;
@@ -20,7 +20,7 @@ export const profile = {
 export const seo = {
   title: 'Taras Drapalyuk',
   description:
-    'Senior software developer @ ANNA Money — 10+ years building Python and Go open source (aiohttp, MCP)',
+    'Senior software developer @ ANNA Money — 10+ years building Python and Go open source',
   image: '/profile.png',
 } as const;
 
