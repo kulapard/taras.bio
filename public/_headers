@@ -1,0 +1,13 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), accelerometer=(), gyroscope=(), magnetometer=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Cross-Origin-Opener-Policy: same-origin
+
+# Header-only hardening that a CSP <meta> tag cannot deliver (frame-ancestors + HSTS
+# are spec-ignored in meta). Content-Security-Policy itself is set by Astro's native
+# CSP (astro.config.mjs -> security.csp), which auto-hashes the inline script/style.
+# Do NOT add `preload` to HSTS until every subdomain is confirmed HTTPS-capable.
+# Permissions-Policy omits clipboard-write so the ShareButton clipboard fallback keeps working.

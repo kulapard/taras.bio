@@ -36,4 +36,19 @@ if (missing.length > 0) {
   for (const m of missing) console.error('  - ' + m);
   process.exit(1);
 }
-console.log(`check-build OK — all ${required.length} required strings present.`);
+
+// Guard: every href must be https://, root-relative (/), or a fragment (#).
+// Catches a careless future edit in site.ts introducing a dangerous URL scheme
+// (javascript:, data:, vbscript:) that HTML-escaping would NOT neutralize.
+const hrefs = [...html.matchAll(/href="([^"]*)"/g)].map((m) => m[1]);
+const badHrefs = hrefs.filter((h) => !/^(https:\/\/|\/|#)/.test(h));
+
+if (badHrefs.length > 0) {
+  console.error('check-build FAILED. Disallowed href scheme(s) in dist/index.html:');
+  for (const h of badHrefs) console.error('  - ' + h);
+  process.exit(1);
+}
+
+console.log(
+  `check-build OK — all ${required.length} required strings present; ${hrefs.length} hrefs scheme-safe.`,
+);
