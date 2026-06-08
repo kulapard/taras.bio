@@ -38,12 +38,12 @@ const ogImage = new URL(seo.image, site).href;
       <SocialBar />
 
       <section class="links">
-        {links.map((l) => <LinkButton href={l.href} label={l.label} icon={l.icon} />)}
+        {links.map((l) => <LinkButton href={l.href} label={l.label} icon={l.icon} sub={l.sub} />)}
       </section>
 
       <h2 class="section-title">My projects:</h2>
       <section class="links">
-        {projects.map((p) => <LinkButton href={p.href} label={p.label} />)}
+        {projects.map((p) => <LinkButton href={p.href} label={p.label} sub={p.sub} />)}
       </section>
     </main>
   </body>

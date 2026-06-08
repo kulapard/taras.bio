@@ -1,5 +1,4 @@
 ---
-import Icon from './Icon.astro';
 import { profile } from '../data/site';
 ---
 <header class="profile">
@@ -10,11 +9,6 @@ import { profile } from '../data/site';
     height="120"
     alt={`Profile photo of ${profile.name}`}
   />
-  <h1 class="profile__name">
-    {profile.name}
-    {profile.verified && (
-      <span class="profile__verified"><Icon name="verified" size={20} /></span>
-    )}
-  </h1>
+  <h1 class="profile__name">{profile.name}</h1>
   <p class="profile__bio">{profile.bio}</p>
 </header>

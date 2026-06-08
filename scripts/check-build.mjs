@@ -24,6 +24,8 @@ const required = [
   'https://github.com/kulapard/aiohttp-apigami',
   'https://github.com/kulapard/dayone-to-obsidian',
   'https://github.com/kulapard/go-eatme',
+  // project subtitle (proves sub rendering)
+  'Native Model Context Protocol toolkit',
   // seo / og
   'og:image',
   'twitter:card',

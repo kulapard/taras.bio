@@ -5,13 +5,17 @@ interface Props {
   href: string;
   label: string;
   icon?: string;
+  sub?: string;
 }
 
-const { href, label, icon } = Astro.props;
+const { href, label, icon, sub } = Astro.props;
 ---
 <a class="link-button" href={href} target="_blank" rel="noopener noreferrer">
   {icon && (
     <span class="link-button__icon"><Icon name={icon} size={24} /></span>
   )}
-  <span class="link-button__label">{label}</span>
+  <span class="link-button__text">
+    <span class="link-button__label">{label}</span>
+    {sub && <span class="link-button__sub">{sub}</span>}
+  </span>
 </a>

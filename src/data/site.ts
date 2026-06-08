@@ -8,12 +8,12 @@ export interface LinkItem {
   label: string;
   href: string;
   icon?: string; // omitted for project links
+  sub?: string; // optional muted second line (used by project pills)
 }
 
 export const profile = {
   name: 'Taras Drapalyuk',
   bio: '10+ years turning coffee into Python, Go & open-source AI tools\nSenior dev @ ANNA Money',
-  verified: true,
   photo: '/profile.png',
 } as const;
 
@@ -33,14 +33,15 @@ export const socials: SocialLink[] = [
 ];
 
 export const links: LinkItem[] = [
+  { label: 'Message me on Telegram', href: 'https://t.me/kulapard', icon: 'telegram' },
   { label: 'My Code', href: 'https://github.com/kulapard', icon: 'github' },
   { label: 'My Articles on HackerNoon', href: 'https://hackernoon.com/u/taras_n4git', icon: 'hackernoon' },
   { label: 'Buy Me a Coffee', href: 'https://www.buymeacoffee.com/kulapard', icon: 'buymeacoffee' },
 ];
 
 export const projects: LinkItem[] = [
-  { label: 'MCP servers on aiohttp', href: 'https://github.com/kulapard/aiohttp-mcp' },
-  { label: 'OpenAPI/Swagger docs & validation for aiohttp', href: 'https://github.com/kulapard/aiohttp-apigami' },
-  { label: 'Day One to Obsidian converter', href: 'https://github.com/kulapard/dayone-to-obsidian' },
-  { label: 'Run git/hg across many repos at once (Go CLI)', href: 'https://github.com/kulapard/go-eatme' },
+  { label: 'MCP servers on aiohttp', href: 'https://github.com/kulapard/aiohttp-mcp', sub: 'Native Model Context Protocol toolkit · Python · PyPI' },
+  { label: 'OpenAPI/Swagger docs & validation for aiohttp', href: 'https://github.com/kulapard/aiohttp-apigami', sub: 'Typed, actively maintained · Python · PyPI' },
+  { label: 'Day One to Obsidian converter', href: 'https://github.com/kulapard/dayone-to-obsidian', sub: 'CLI for migrating journals · Python · PyPI' },
+  { label: 'Run git/hg across many repos at once', href: 'https://github.com/kulapard/go-eatme', sub: 'Go CLI · Homebrew' },
 ];
