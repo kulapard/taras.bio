@@ -12,7 +12,7 @@ export interface LinkItem {
 
 export const profile = {
   name: 'Taras Drapalyuk',
-  bio: '10+ years turning coffee into Python, Go & open-source AI tools.\nSenior dev @ ANNA Money.',
+  bio: '10+ years turning coffee into Python, Go & open-source AI tools\nSenior dev @ ANNA Money',
   verified: true,
   photo: '/profile.png',
 } as const;
