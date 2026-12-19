@@ -17,14 +17,14 @@ export interface LinkItem {
 
 export const profile = {
   name: 'Taras Drapalyuk',
-  bio: 'I design systems, build AI agents, and code with them.\nSenior dev @ ANNA Money',
+  bio: 'I design systems, build AI agents, and code with them.\nSenior dev',
   photo: '/profile.png',
 } as const;
 
 export const seo = {
   title: 'Taras Drapalyuk',
   description:
-    'I design systems, build AI agents, and code with them. Senior dev @ ANNA Money.',
+    'I design systems, build AI agents, and code with them. Senior dev.',
   image: '/profile.png',
 } as const;
 
