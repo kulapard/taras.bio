@@ -30,7 +30,7 @@ Repository settings (Settings → Pages):
 - Source: GitHub Actions
 - Custom domain: `taras.bio`, Enforce HTTPS on. With an Actions source the domain lives in these settings; a `CNAME` file is ignored.
 
-The domain is verified for the `kulapard` account (GitHub profile → Settings → Pages), so no other GitHub account can claim it.
+Keep `taras.bio` verified for the `kulapard` account (GitHub profile → Settings → Pages → Verified domains, TXT record below), so no other GitHub account can claim it.
 
 **Response headers.** GitHub Pages does not let a site set its own headers, so `public/_headers` (and the CSP line that `scripts/gen-csp-header.mjs` adds to `dist/_headers`) applies only to the Cloudflare preview below. On production the CSP comes from the `<meta>` tag Astro generates; `frame-ancestors` and the other `_headers` entries are not sent.
 
