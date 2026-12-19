@@ -32,7 +32,7 @@ Add a pill **"Message me on Telegram"** → `https://t.me/kulapard` with the Tel
 - Reuses the existing `telegram` icon and the already-asserted `t.me/kulapard` URL.
 
 ### 4. Bio — keep current
-`10+ years turning coffee into Python, Go & open-source AI tools / Senior dev @ ANNA Money` already signals the niche; the project subtitles do the "sharpening". No change.
+`10+ years turning coffee into Python, Go & open-source AI tools / Senior dev` already signals the niche; the project subtitles do the "sharpening". No change.
 
 ## Out of scope (deliberately)
 About-section, /CV, project pages, talks list, analytics, social-link pruning — not for this enriched-minimal pass (revisit later if goal shifts to hiring).

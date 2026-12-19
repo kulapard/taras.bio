@@ -31,7 +31,7 @@
 
 **Profile**
 - Name: `Taras Drapalyuk` (with blue verified checkmark — decorative)
-- Bio: `Passionate software developer with 10+ years of experience @ ANNA Money`
+- Bio: `Passionate software developer with 10+ years of experience`
 - Photo: `https://cdn.bio.link/uploads/profile_pictures/2024-01-09/m7qItPxNo5BWxvQpPx3lcpFlfhefnT74.png` (300×300 PNG) → download to `public/profile.png`
 
 **Socials** (outlined icons, in order)
