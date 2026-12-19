@@ -1,3 +1,7 @@
+// scripts/check-build.mjs imports this file with Node's built-in type stripping,
+// so keep it to erasable TypeScript: no enums or namespaces, and only `import type`
+// from .astro files.
+
 export interface SocialLink {
   platform: string;
   icon: string; // Icon name resolved in Icon.astro

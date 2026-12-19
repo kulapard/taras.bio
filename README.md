@@ -16,7 +16,8 @@ npm install
 npm run dev      # local dev server
 npm run build    # static output -> dist/
 npm run preview  # serve the built dist/
-npm run check    # assert all links/meta present in dist/index.html
+npm run check    # assert every item in src/data/site.ts renders in dist/index.html
+npm test         # test the check itself (scripts/check-build.test.mjs)
 ```
 
 ## Deploy (GitHub Pages)
@@ -58,7 +59,9 @@ src/
   components/            # ProfileHeader, SocialBar, LinkButton, Icon, ShareButton
   styles/global.css      # theme tokens, light + dark, layout
 public/                  # profile.png, favicon.svg (served as-is)
-scripts/check-build.mjs  # post-build content assertion (npm run check)
+scripts/check-build.mjs  # post-build check: every content item renders (npm run check)
+scripts/check-build.test.mjs  # tests for the check (npm test)
+GLOSSARY.md              # domain terms: Profile, Social, Link, Project, Subtitle
 ```
 
 ## License
