@@ -153,7 +153,7 @@ export interface LinkItem {
 
 export const profile = {
   name: 'Taras Drapalyuk',
-  bio: 'Passionate software developer with 10+ years of experience @ ANNA Money',
+  bio: 'Passionate software developer with 10+ years of experience',
   verified: true,
   photo: '/profile.png',
 } as const;
@@ -161,7 +161,7 @@ export const profile = {
 export const seo = {
   title: 'Taras Drapalyuk',
   description:
-    'Passionate software developer with 10+ years of experience @ ANNA Money',
+    'Passionate software developer with 10+ years of experience',
   image: '/profile.png',
 } as const;
 
@@ -714,7 +714,7 @@ const html = readFileSync(new URL('../dist/index.html', import.meta.url), 'utf8'
 const required = [
   // profile
   'Taras Drapalyuk',
-  'Passionate software developer with 10+ years of experience @ ANNA Money',
+  'Passionate software developer with 10+ years of experience',
   '/profile.png',
   // socials
   'https://instagram.com/kulapard',
