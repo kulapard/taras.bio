@@ -11,3 +11,7 @@ _archive_old/
 
 # local Claude Code tooling
 .claude/
+.remember/
+
+# local wrangler state
+.wrangler/
