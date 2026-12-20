@@ -1,6 +1,6 @@
-// scripts/check-build.mjs imports this file with Node's built-in type stripping,
-// so keep it to erasable TypeScript: no enums or namespaces, and only `import type`
-// from .astro files.
+// scripts/check-build.mjs and site.test.mjs import this file with Node's built-in
+// type stripping, so keep it to erasable TypeScript: no enums or namespaces, and
+// only `import type` from .astro files.
 
 export interface SocialLink {
   platform: string;
@@ -21,11 +21,19 @@ export const profile = {
   photo: '/profile.png',
 } as const;
 
+// The bio as one line of sentences: each bio line ends in a period unless it
+// already ends in ".", "!" or "?". site.test.mjs covers it.
+export function descriptionFromBio(bio: string): string {
+  return bio
+    .split('\n')
+    .map((line) => (/[.!?]$/.test(line) ? line : `${line}.`))
+    .join(' ');
+}
+
 export const seo = {
-  title: 'Taras Drapalyuk',
-  description:
-    'I design systems, build AI agents, and code with them. Senior dev.',
-  image: '/profile.png',
+  title: profile.name,
+  description: descriptionFromBio(profile.bio),
+  image: profile.photo,
 } as const;
 
 export const socials: SocialLink[] = [
