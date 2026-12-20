@@ -7,7 +7,7 @@ Self-hosted static version of my links page (formerly on [bio.link](https://bio.
 All content lives in [`src/data/site.ts`](src/data/site.ts) — profile, socials, links, projects. Edit that file, open a PR, merge; CI rebuilds and deploys `main` automatically.
 
 - Profile photo: replace [`public/profile.png`](public/profile.png).
-- Icons: brand icons (GitHub, social networks, Buy Me a Coffee, HackerNoon) render as inline SVG from the [`simple-icons`](https://simpleicons.org/) package, resolved by name in [`src/components/Icon.astro`](src/components/Icon.astro). To add a link with an icon, set its `icon` field to a key present in that component's `BRAND` map.
+- Icons: brand icons (GitHub, social networks, Buy Me a Coffee, HackerNoon) render as inline SVG from the [`simple-icons`](https://simpleicons.org/) package, resolved by name in [`src/components/Icon.astro`](src/components/Icon.astro). To add a link with an icon, set its `icon` field to a name in that module's `ICONS` table; an unknown name fails the build.
 
 ## Develop
 
