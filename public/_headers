@@ -6,6 +6,8 @@
   Strict-Transport-Security: max-age=31536000; includeSubDomains
   Cross-Origin-Opener-Policy: same-origin
 
+# Only the Cloudflare preview applies this file; GitHub Pages ignores it
+# (README "Response headers").
 # Content-Security-Policy is NOT listed here in source: the postbuild script
 # scripts/gen-csp-header.mjs reads Astro's auto-hashed CSP from the built <meta>
 # tag and injects it as a real CSP header into dist/_headers on every build

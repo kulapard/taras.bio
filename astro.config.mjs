@@ -8,7 +8,7 @@ export default defineConfig({
   // ShareButton script + inline styles and injects them into script-src/style-src
   // of a generated <meta http-equiv="content-security-policy"> — so the CSP
   // self-heals on every build instead of breaking on each edit.
-  // (frame-ancestors is ignored in a meta tag; X-Frame-Options in public/_headers covers it.)
+  // (frame-ancestors is ignored in a meta tag; on GitHub Pages nothing enforces it — see README "Response headers".)
   security: {
     csp: {
       algorithm: 'SHA-256',

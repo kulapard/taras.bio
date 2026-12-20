@@ -6,6 +6,7 @@
 // scanners (securityheaders.com) and ignores `frame-ancestors`/`report-*`. By
 // copying the exact, freshly-built CSP into an HTTP header here, we get a real
 // header CSP that self-heals on every build — no hand-maintained hashes.
+// Only the Cloudflare preview reads dist/_headers; GitHub Pages ignores it (README "Response headers").
 import { readFileSync, writeFileSync } from 'node:fs';
 
 const htmlPath = new URL('../dist/index.html', import.meta.url);
